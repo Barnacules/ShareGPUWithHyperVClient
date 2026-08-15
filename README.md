@@ -1,8 +1,10 @@
+
+
 # Share GPU With Hyper-V Client v1.1 (by: Barnacules)
 This PowerShell script will enable GPU partitioning of your nVidia GPU in your host PC with the guest operating system allowing for hardware accelerated video in your Windows 10 -or- Windows 11 guest operating systems running under Hyper-V. It's terrible that Microsoft doesn't document this process well at all and still leads people to documentation on RemoteFX which is a dead technology long removed from Windows 10 and Windows 11 due to security issues and it ends up wasting tons of peoples time going down that avenue (like I did) only to be disappointed. This script by default will only allocate one GPU due to issues with multiple GPU laptops but can be easily modified to pick a specific GPU or partition multiple GPU's. Right now I have my VM's using my second Titan XP I installed in my system so the RTX 3080 gets used by the host 100% and I can share the Titan XP with the VM's and use it for other machine learning stuff without bogging down my system too much. Honestly, this script has freed me from VMWare and allowed me to use Hyper-V.
 
 # Requirements
-- This only works with Nvidia GTX & RTX series GPU's greater then 10xx or newer
+- This only works with Nvidia GTX & RTX series GPU's greater than 10xx or newer
 - VM guest must be running Windows 10 -or- Windows 11 since both Guest and Host need to run the same exact driver
 - You must shut down the VM before running this script
 - I've only tested this with Type 2 Hypervisors, but should work with Type 1 from what I've read
@@ -25,4 +27,3 @@ By default Remote Desktop Client (MSTSC.EXE) is locked at 30fps max so when you 
 
 # Got Questions or want to say thank you 🤗
 You can find all my links on linktr.ee/barnacules to my various live streams, social media, discord, etc. I'm a very interactive person and make my living as an online content creator. I mostly live stream these days but all of my streams are interactive and I really enjoy meeting new people, entertaining them and educating them 🙏 Hope to see you around if you found this at all useful 👍
-
